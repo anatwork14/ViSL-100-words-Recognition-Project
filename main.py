@@ -147,7 +147,7 @@ elif input_mode == "📷 Webcam":
 if sequence is not None and len(sequence) > 0:
     st.success(f"Đã thu được {len(sequence)} frame keypoints.")
     
-    # Lọc và chọn 20 frame đặc trưng
+    # Lọc và chọn 30 frame đặc trưng
     from src.MediaPipeProcess.create_numpy_data import interpolate_keypoints
     sequence_filtered = interpolate_keypoints(sequence, 30)
     if sequence_filtered is None:
